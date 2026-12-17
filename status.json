@@ -1,8 +1,1 @@
-{
-  "schemaVersion": 1,
-  "state": "operational",
-  "message": "",
-  "affectedServices": [],
-  "updatedAt": "2026-12-17T00:00:00Z",
-  "eta": null
-}
+{"schemaVersion":1,"state":"operational","message":"","affectedServices":[],"updatedAt":"2026-12-17T00:00:00Z","eta":null}
